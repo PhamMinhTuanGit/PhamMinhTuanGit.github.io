@@ -16,8 +16,9 @@ theme = 'PaperMod'
   [params.homeInfoParams]
     Title = "Hi there 👋, I'm Minh-Tuan Pham"
     Content = """
-    Sinh viên K67 - ĐH Bách Khoa Hà Nội (HUST).
-    Major: Advanced Control | Deep Learning | Robotics.
+    Bsc in Control Engineering and Automation - Talent Program - HUST.
+    AI Engineer - Viettel Robotics Center
+    Major: Advanced Control | Reinforcement Learning | Robotics.
     """
 
   # Mạng xã hội (thay link của bạn vào)
