@@ -1,5 +1,5 @@
 baseURL = 'https://phamminhtuangit.github.io/' # Sau này thay bằng link GitHub của bạn
-languageCode = 'vi'
+locale = 'vi'
 title = 'Control & AI Lab'
 theme = 'PaperMod'
 
